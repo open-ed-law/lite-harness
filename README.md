@@ -72,7 +72,7 @@ point you to the right file at each step.
 | Part | What you do | Time | Material |
 |---|---|---|---|
 | **1 · Why** | What an AI agent is, and who controls it | 10 min | [Slides](docs/slides.pdf) 3–4 |
-| **2 · Set up** | Accounts, an API key, the workspace, a check | 20 min | **[START-HERE.md](START-HERE.md)** |
+| **2 · Set up** | Accounts, an API key, the workspace, a check | 20 min | **[START-HERE.md](START-HERE.md)** · [one-page PDF](docs/setup-instructions.pdf) |
 | **3 · The task** | The three problems, and how to score an answer | 15 min | Slides 7–12 · [the scorecard](docs/02-what-good-looks-like.md) |
 | **4 · How it works** | The model, the harness, the loop, tools, memory, the skill file | 30 min | Slides 13–21 · [how the harness works](docs/00-how-the-harness-works.md) · [animated explainer](docs/agents-in-motion.html), sheets 1–2 |
 | **5 · First run** | Run problem 1 with the empty skill file, and score it | 20 min | Slide 22 |
@@ -139,6 +139,7 @@ harness/              the harness itself, about 300 lines of plain Python
 problems/             the three matters
 docs/                 the course material
   slides.pdf/.html      the slides that walk you through the course
+  setup-instructions.pdf  the setup steps on one printable page
   agents-in-motion.html animated explainer: chat, agent, orchestration
   00-03 *.md            the readings
   worked-examples/      a strong skill file, and two outputs to compare

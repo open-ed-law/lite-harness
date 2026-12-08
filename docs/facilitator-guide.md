@@ -96,7 +96,8 @@ wrong question — and the skill file is what sends it looking.
       roughly 45,000 tokens per run**; a working participant runs it eight to
       twelve times. If the allowance is tight, say so up front and suggest
       `--loops=3` while drafting.
-- [ ] Send `START-HERE.md` at least 48 hours ahead. Ask for a reply confirming
+- [ ] Send `START-HERE.md`, or the one-page `docs/setup-instructions.pdf`, at
+      least 48 hours ahead. Ask for a reply confirming
       `python3 run.py --check` passed. Chase non-repliers. **This is the single
       highest-value thing you can do.**
 - [ ] Run `python3 run.py --selftest` on a fresh clone. No key needed.

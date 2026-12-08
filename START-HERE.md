@@ -4,6 +4,10 @@
 it is the only part of the course that can go wrong, and the rest of the course
 assumes it works.
 
+*Prefer one printable page? The same steps are in
+[`docs/setup-instructions.pdf`](docs/setup-instructions.pdf). This file has
+more detail, and covers working on your own computer.*
+
 You need two accounts:
 
 1. A **GitHub account** — [github.com/signup](https://github.com/signup). This is
